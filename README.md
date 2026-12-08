@@ -1,7 +1,3 @@
-# 💫 About Me:
-I am currently studying Data Science at Lingaya's Vidyapeeth<br>I looking to collaborate with anyone who is interested in cross platform Applications<br>While working on cross Platform Apps I would love to integrate AI into it<br>i am currently Learning RAG, RPA and Autonomous system to make things easy<br>
-
-
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhatiavansh1416@gmail.com) 
 
